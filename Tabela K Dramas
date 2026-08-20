@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html>
-
-<body>
+<style>
 tr{
   background-image: linear-gradient(to right, white, pink);
     }
+</style>
+<body>
+
 <h2> DORAMAS </h2>
 <table border=0>
   <tr>
