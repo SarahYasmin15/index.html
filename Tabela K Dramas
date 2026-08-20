@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
 <style>
-tr{
-  background-image: linear-gradient(to right, white, pink);
+table{
+  background-image: linear-gradient(to top, white, pink);
     }
 </style>
 <body>
