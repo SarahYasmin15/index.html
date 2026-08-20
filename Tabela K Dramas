@@ -2,14 +2,12 @@
 <html>
 
 <body>
-
+tr{
+  background-image: linear-gradient(to right, white, pink);
+    }
 <h2> DORAMAS </h2>
-
 <table border=0>
   <tr>
-#grad {
-  background-image: linear-gradient(to bottom, white, blue);
-}
     <th> Romance </th>
     <th> Ação </th>
     <th> K Trauma </th>
