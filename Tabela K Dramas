@@ -7,6 +7,9 @@
 
 <table border=0>
   <tr>
+#grad {
+  background-image: linear-gradient(to bottom, white, blue);
+}
     <th> Romance </th>
     <th> Ação </th>
     <th> K Trauma </th>
